@@ -2,6 +2,8 @@
 
 > Légende : **[Fait]** = vérifié dans les fichiers ou pendant la session. **[Suggestion]** = idée, rien n'est décidé.
 
+> Mise à jour du 22 décembre 2026 : les collocations et les sous-onglets du Vocabulaire sont enregistrés dans Git, sur `main`. Les mentions « non commité » ou « non publié » des sections 5 à 8 décrivent l'état au moment de leur rédaction.
+
 ## 1. Objectif et état actuel
 - **[Fait]** Le projet est une application web pour préparer le DALF C1 et C2 (examen de français niveau avancé).
 - **[Fait]** L'application est déjà publiée sur GitHub Pages : https://tbrapor-arch.github.io/cahier-dalf/
@@ -20,8 +22,8 @@
 - 1 410 mots et expressions en 30 thèmes.
 - 14 textes d'écoute avec transcription synchronisée.
 - Quiz.
-- **[Fait]** 70 collocations (50 + 20 ajoutées en v12, non commitées ni publiées) : cartes, liste, quiz.
-- **[Fait, non publié]** L'onglet Vocabulaire a trois sous-onglets : Thèmes (29 thèmes, 1 312 entrées), Expressions (le thème « Expressions », 100 entrées) et Collocations (50 fiches). Vue compacte disponible dans les listes. Voir section 6bis.
+- **[Fait]** 70 collocations (50 + 20 ajoutées en v12) : cartes, liste, quiz.
+- **[Fait]** L'onglet Vocabulaire a trois sous-onglets : Thèmes (29 thèmes, 1 312 entrées), Expressions (le thème « Expressions », 100 entrées) et Collocations (50 fiches). Vue compacte disponible dans les listes. Voir section 6bis.
 - Onglet Examen : entraînement en séries, examen blanc au format officiel, méthode de l'écrit.
 - Fonctionnement hors ligne et installation sur l'écran d'accueil.
 
@@ -29,7 +31,7 @@
 | Fichier | Rôle |
 |---|---|
 | `index.html` | Toute l'application |
-| `sw.js` | Cache hors ligne. `VERSION` (actuellement `cahier-dalf-v12`, modifiée localement, pas encore commitée ni publiée) est à incrémenter à chaque mise à jour |
+| `sw.js` | Cache hors ligne. `VERSION` est à incrémenter à chaque mise à jour |
 | `manifest.webmanifest` | Informations d'installation |
 | `icons/` | Icônes de l'application |
 | `README.md` | Présentation courte du projet |
